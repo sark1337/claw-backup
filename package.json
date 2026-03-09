@@ -1,0 +1,35 @@
+{
+  "name": "claw-backup",
+  "version": "1.0.0",
+  "description": "OpenClaw backup skill - encrypted memory backup to Arweave via Turbo/ARx",
+  "type": "module",
+  "main": "scripts/backup.mjs",
+  "scripts": {
+    "backup": "node scripts/backup.mjs",
+    "restore": "node scripts/restore.mjs",
+    "list": "node scripts/list.mjs",
+    "share": "node scripts/share.mjs",
+    "setup": "node scripts/wallet-setup.mjs"
+  },
+  "dependencies": {
+    "@ardrive/turbo-sdk": "^1.41.0",
+    "archiver": "^7.0.1",
+    "arweave": "^1.15.7",
+    "unzipper": "^0.12.3"
+  },
+  "keywords": [
+    "openclaw",
+    "arweave",
+    "backup",
+    "encryption",
+    "memory",
+    "turbo",
+    "arx"
+  ],
+  "author": "sark",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openclaw/skills"
+  }
+}
